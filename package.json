@@ -1,7 +1,7 @@
 {
   "name": "@andikhadian/changelog-kuy",
   "version": "1.0.6",
-  "description": "",
+  "description": "Interactive CLI that writes your changelog in the Keep a Changelog format",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"

@@ -128,11 +128,7 @@ function createChangelog() {
     `All notable changes to ${major}.${minor}.x version will be documented in this file.`
   )
 
-  if (!fs.existsSync(ROOT_DIR)) {
-    fs.mkdir(ROOT_DIR, (err) => {
-      if (err) throw new Error(`Error write file: ${err.message}`)
-    })
-  }
+  fs.mkdirSync(ROOT_DIR, { recursive: true })
 
   if (fs.existsSync(targetFile)) {
     changelog = parser(fs.readFileSync(targetFile, 'utf-8'))
