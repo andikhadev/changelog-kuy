@@ -1,6 +1,6 @@
 {
   "name": "@andikhadian/changelog-kuy",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Interactive CLI that writes your changelog in the Keep a Changelog format",
   "main": "index.js",
   "scripts": {
